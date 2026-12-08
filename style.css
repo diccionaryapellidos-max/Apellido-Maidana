@@ -71,3 +71,33 @@ ol.references {
     padding-top: 15px;
     margin-top: 30px;
 }
+
+
+.tabla-comparativa {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+}
+
+.tabla-comparativa th,
+.tabla-comparativa td {
+    border: 1px solid #d0d7de;
+    padding: 0.65rem 0.85rem;
+    text-align: left;
+}
+
+.tabla-comparativa th {
+    background-color: #f6f8fa;
+}
+
+figure {
+    margin: 1.25rem 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 0.4rem;
+}

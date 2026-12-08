@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://diccionaryapellidos-max.github.io/Apellido-Maidana/sitemap.xml
