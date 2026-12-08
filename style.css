@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
@@ -32,6 +38,11 @@ h2 {
     text-align: center;
 }
 
+h3 {
+    font-size: 1.15em;
+    margin-top: 22px;
+}
+
 .titulo-referencias {
     text-align: left;
 }
@@ -49,7 +60,18 @@ li {
     margin-bottom: 15px;
 }
 
-/* Reglas compartidas para todas las imágenes */
+/* Imágenes y pies de foto */
+figure {
+    margin: 1.25rem 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 0.4rem;
+}
+
 .imagen-origen,
 .imagen-censo,
 .imagen-maidagan {
@@ -64,6 +86,30 @@ li {
 .imagen-censo { max-width: 600px; }
 .imagen-maidagan { max-width: 200px; }
 
+/* Tabla comparativa */
+.tabla-comparativa {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+    table-layout: fixed;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.tabla-comparativa th,
+.tabla-comparativa td {
+    border: 1px solid #d0d7de;
+    padding: 0.65rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tabla-comparativa th {
+    background-color: #f6f8fa;
+}
+
+/* Referencias */
 ol.references {
     font-size: 0.9em;
     color: #54595d;
@@ -72,32 +118,30 @@ ol.references {
     margin-top: 30px;
 }
 
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
 
-.tabla-comparativa {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 1.5rem 0;
-    font-size: 0.95rem;
-}
+    .container {
+        padding: 20px 15px;
+    }
 
-.tabla-comparativa th,
-.tabla-comparativa td {
-    border: 1px solid #d0d7de;
-    padding: 0.65rem 0.85rem;
-    text-align: left;
-}
+    h1 {
+        font-size: 1.7em;
+    }
 
-.tabla-comparativa th {
-    background-color: #f6f8fa;
-}
+    h2 {
+        font-size: 1.3em;
+    }
 
-figure {
-    margin: 1.25rem 0;
-    text-align: center;
-}
+    .tabla-comparativa {
+        font-size: 0.82rem;
+    }
 
-figcaption {
-    font-size: 0.85rem;
-    color: #555;
-    margin-top: 0.4rem;
+    .tabla-comparativa th,
+    .tabla-comparativa td {
+        padding: 0.45rem 0.4rem;
+    }
 }
